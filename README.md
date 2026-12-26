@@ -7,7 +7,7 @@
 | [url-check-job](url-check-job/) | URL が応答するか調べるジョブ。まず試すならこれ | なし |
 | [todo-app](todo-app/) | TODO の Web アプリと、定時ジョブ 2 つ | PostgreSQL（テンプレート） |
 | [shop](shop/) | 複数言語の EC システム（Go、Rust、JavaScript、Python、PHP、Java、Ruby） | PostgreSQL、Redis、Mailpit、共有ボリューム |
-| [railpack](railpack/) | Dockerfile なしの 3 つ（Go、Node.js、Python） | なし〜PostgreSQL、Redis |
+| [railpack](railpack/) | 小さな 3 つ（Go、Node.js、Python）。Railpack でも Dockerfile でも動かせる | なし〜PostgreSQL、Redis |
 
 GitHub から追加する場合、選べるのは**書き込み権限のある公開リポジトリ**だけです。このフォルダを公開リポジトリに push して、ウィザードの「アプリのフォルダ」で各フォルダを選びます。秘密の値はリポジトリに入れないでください。
 
