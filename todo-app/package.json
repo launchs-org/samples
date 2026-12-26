@@ -1,0 +1,17 @@
+{
+  "name": "launchs-sample-todo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "job:report": "node jobs/report.js",
+    "job:cleanup": "node jobs/cleanup.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
